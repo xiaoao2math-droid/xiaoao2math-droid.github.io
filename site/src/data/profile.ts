@@ -127,6 +127,7 @@ export const publications: Publication[] = [
 export const publicationNote = { en: 'Research papers and preprints. * Corresponding author.', zh: '研究论文与预印本。* 表示通讯作者。' };
 
 export const competitions: RecognitionItem[] = [
+  { period: '2026', title: { zh: '全国大学生数学竞赛省级二等奖', en: 'Provincial Second Prize, Chinese Mathematics Competitions' }, subtitle: { zh: '省级', en: 'Provincial' } },
   { period: '2026', title: { zh: '全国大学生数学建模竞赛甘肃省特等奖（队长）', en: 'Gansu Provincial Grand Prize, CUMCM (team leader)' }, subtitle: { zh: '省级', en: 'Provincial' } },
   { period: '2026', title: { zh: '美国大学生数学建模竞赛 H 奖（队长）', en: 'Honorable Mention, Mathematical Contest in Modeling (team leader)' }, subtitle: { zh: '国际竞赛', en: 'International' } },
   { period: '2025', title: { zh: '全国大学生数学建模竞赛省级一等奖', en: 'Provincial First Prize, CUMCM' }, subtitle: { zh: '省级', en: 'Provincial' } },
