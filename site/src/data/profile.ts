@@ -106,7 +106,7 @@ export const publications: Publication[] = [
       zh: 'Positive solutions to semipositone problems with mean curvature operator in Minkowski space'
     },
     authors: ['Ao Xiao'],
-    status: { en: 'Under review', zh: '在审' },
+    status: { en: 'Accepted by SEAMS', zh: 'SEAMS 已录用' },
     pdf: 'https://arxiv.org/pdf/2608.05711',
     url: 'https://arxiv.org/abs/2608.05711',
     description: { en: 'Independent research on positive solutions for a one-dimensional Minkowski-curvature equation with mixed boundary conditions and a sign-changing nonlinearity.', zh: '独立研究。围绕具有混合边界条件与变号非线性项的一维 Minkowski 曲率方程，研究正解的存在性。' }
