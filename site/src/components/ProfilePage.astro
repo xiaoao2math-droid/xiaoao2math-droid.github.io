@@ -276,6 +276,17 @@ const personalIconMap: Record<string, { path: string }> = {
                       </div>
                     </div>
                     <p class="paper-abstract"><span data-locale="en">{publication.description.en}</span><span data-locale="zh">{publication.description.zh}</span></p>
+                    {publication.journal && (
+                      <div class="publication-journal">
+                        <a href={publication.journal.url} target="_blank" rel="noopener noreferrer" lang="en">
+                          <cite>{publication.journal.name}</cite>
+                        </a>
+                        <p>
+                          <span data-locale="en">{publication.journal.description.en}</span>
+                          <span data-locale="zh">{publication.journal.description.zh}</span>
+                        </p>
+                      </div>
+                    )}
                   </div>
                 </article>
               ))

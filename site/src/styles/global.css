@@ -916,6 +916,33 @@ svg {
   cursor: default;
 }
 
+.publication-journal {
+  margin-top: 0.9rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink-4);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.publication-journal a {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 0.18em;
+}
+
+.publication-journal a:hover {
+  color: var(--accent-hover);
+  text-decoration-color: currentColor;
+}
+
+.publication-journal p {
+  margin: 0.2rem 0 0;
+}
+
 .award-list {
   display: flex;
   flex-direction: column;

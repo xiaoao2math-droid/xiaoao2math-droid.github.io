@@ -21,6 +21,7 @@ export type Publication = {
   code?: string;
   url: string;
   description: Localized;
+  journal?: { name: string; url: string; description: Localized };
 };
 
 export const profile = {
@@ -107,6 +108,14 @@ export const publications: Publication[] = [
     },
     authors: ['Ao Xiao'],
     status: { en: 'Accepted by SEAMS', zh: 'SEAMS 已录用' },
+    journal: {
+      name: 'Southeast Asian Bulletin of Mathematics',
+      url: 'https://seams-math.org/index.php?Itemid=186&id=75&option=com_content&view=article',
+      description: {
+        en: 'A journal of the Southeast Asian Mathematical Society that publishes original research across mathematics.',
+        zh: '东南亚数学会的学术期刊，刊载数学各领域的原创研究。'
+      }
+    },
     pdf: 'https://arxiv.org/pdf/2608.05711',
     url: 'https://arxiv.org/abs/2608.05711',
     description: { en: 'Independent research on positive solutions for a one-dimensional Minkowski-curvature equation with mixed boundary conditions and a sign-changing nonlinearity.', zh: '独立研究。围绕具有混合边界条件与变号非线性项的一维 Minkowski 曲率方程，研究正解的存在性。' }
@@ -118,6 +127,14 @@ export const publications: Publication[] = [
     authors: ['Ao Xiao', 'Qiteng Guo'],
     correspondingAuthor: 'Ao Xiao',
     status: { en: 'Accepted by CMFT', zh: 'CMFT 已录用' },
+    journal: {
+      name: 'Computational Methods and Function Theory',
+      url: 'https://link.springer.com/journal/40315/aims-and-scope',
+      description: {
+        en: 'A Springer journal focused on complex analysis, its applications, and related computational methods.',
+        zh: 'Springer 出版的数学期刊，聚焦复分析及其应用和相关计算方法。'
+      }
+    },
     pdf: '/papers/xiao-guo-cmft-manuscript.pdf',
     url: 'https://arxiv.org/abs/2608.04540',
     description: { en: 'An infinitesimal circular version of Morera’s theorem, characterizing holomorphicity through asymptotic local circular integrals.', zh: 'Morera 定理的无穷小圆周版本，通过局部圆周积分的渐近条件刻画全纯性。' }
