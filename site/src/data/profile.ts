@@ -18,6 +18,7 @@ export type Publication = {
   correspondingAuthor?: string;
   equalContribution?: string[];
   pdf?: string;
+  doi?: string;
   code?: string;
   url: string;
   description: Localized;
@@ -126,7 +127,7 @@ export const publications: Publication[] = [
     title: { en: 'An Infinitesimal Circular Morera Theorem', zh: 'An Infinitesimal Circular Morera Theorem' },
     authors: ['Ao Xiao', 'Qiteng Guo'],
     correspondingAuthor: 'Ao Xiao',
-    status: { en: 'Accepted by CMFT', zh: 'CMFT 已录用' },
+    status: { en: 'Published online in CMFT', zh: 'CMFT 已上线' },
     journal: {
       name: 'Computational Methods and Function Theory',
       url: 'https://link.springer.com/journal/40315/aims-and-scope',
@@ -135,7 +136,8 @@ export const publications: Publication[] = [
         zh: 'Springer 出版的数学期刊，聚焦复分析及其应用和相关计算方法。'
       }
     },
-    pdf: '/papers/xiao-guo-cmft-manuscript.pdf',
+    pdf: 'https://link.springer.com/content/pdf/10.1007/s40315-026-00630-w.pdf',
+    doi: '10.1007/s40315-026-00630-w',
     url: 'https://arxiv.org/abs/2608.04540',
     description: { en: 'An infinitesimal circular version of Morera’s theorem, characterizing holomorphicity through asymptotic local circular integrals.', zh: 'Morera 定理的无穷小圆周版本，通过局部圆周积分的渐近条件刻画全纯性。' }
   }

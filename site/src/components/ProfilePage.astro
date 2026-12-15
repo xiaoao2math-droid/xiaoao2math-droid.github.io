@@ -255,6 +255,11 @@ const personalIconMap: Record<string, { path: string }> = {
                           </span>
                         )
                       }
+                      {publication.doi && (
+                        <a class="publication-resource-link" href={`https://doi.org/${publication.doi}`} title={publication.doi} target="_blank" rel="noopener noreferrer">
+                          DOI
+                        </a>
+                      )}
                       {
                         publication.url ? (
                           <a class="publication-resource-link publication-code-link" href={publication.url} target="_blank" rel="noopener noreferrer">
