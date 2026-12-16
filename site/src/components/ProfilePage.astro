@@ -386,7 +386,9 @@ const personalIconMap: Record<string, { path: string }> = {
             ) : (
               <a class="personal-link" href={item.url} target={item.label === "Email" ? undefined : "_blank"} rel={item.label === "Email" ? undefined : "noopener noreferrer"} aria-label={item.label} title={item.label}>
                 <span class="personal-link-icon" aria-hidden="true">
-                  {item.label === "Email" ? (
+                  {item.iconSrc ? (
+                    <img src={item.iconSrc} alt="" width="16" height="16" />
+                  ) : item.label === "Email" ? (
                     <svg class="personal-email-icon" viewBox="0 0 24 24" fill="none"><path d="M3.75 6.75h16.5v10.5H3.75zM3.75 7l7.07 5.02a2 2 0 0 0 2.36 0L20.25 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
                   ) : (
                     <svg viewBox="0 0 24 24"><path d={personalIconMap[item.label].path}></path></svg>

@@ -26,6 +26,18 @@ export type Publication = {
   journal?: { name: string; url: string; description: Localized };
 };
 
+type ProfileLink = { label: string; url: string; iconSrc?: string };
+
+const orcidLink: ProfileLink = {
+  label: 'ORCID',
+  url: 'https://orcid.org/0009-0009-8987-1104',
+  iconSrc: '/orcid-id.svg'
+};
+const primarySocials: ProfileLink[] = [
+  { label: 'GitHub', url: 'https://github.com/xiaoao2math-droid' },
+  orcidLink
+];
+
 export const profile = {
   name: 'Xiao Ao',
   authorName: 'Ao Xiao',
@@ -51,7 +63,7 @@ export const profile = {
       '学习之外，我积极参加数学建模与数据挖掘竞赛，也通过抖音和微信公众号分享数学知识与学习资源。我重视清晰的表达、严谨的思考，以及与同伴之间的交流。'
     ]
   },
-  primarySocials: [{ label: 'GitHub', url: 'https://github.com/xiaoao2math-droid' }],
+  primarySocials,
   interests: [
     { en: 'Nonlinear Differential Equations', zh: '非线性微分方程' },
     { en: 'Boundary Value Problems', zh: '边值问题' },
@@ -176,8 +188,9 @@ export const personal = {
   }
 };
 
-export const personalLinks = [
+export const personalLinks: ProfileLink[] = [
   { label: 'Email', url: 'mailto:xiaoao2math@163.com' },
   { label: 'WeChat', url: '#wechat' },
-  { label: 'GitHub', url: 'https://github.com/xiaoao2math-droid' }
+  { label: 'GitHub', url: 'https://github.com/xiaoao2math-droid' },
+  orcidLink
 ];
