@@ -378,7 +378,7 @@ const personalIconMap: Record<string, { path: string }> = {
               <span data-locale="zh">其他平台</span>
             </span>
             {personalLinks.map((item) => item.label === "WeChat" ? (
-              <button class="personal-link" type="button" aria-label="WeChat" title="WeChat" aria-controls="wechat-dialog" aria-expanded="false" data-wechat-trigger data-qr-src="/wechat-personal.png" data-qr-title="个人微信" data-qr-description-zh="扫描二维码，添加我的微信。" data-qr-description-en="Scan the QR code to add me on WeChat.">
+              <button class="personal-link" type="button" aria-label="WeChat" title="WeChat" aria-controls="wechat-dialog" aria-expanded="false" data-wechat-trigger data-qr-src="/wechat-personal.png?v=ad7007d000cf" data-qr-title="个人微信" data-qr-description-zh="扫描二维码，添加我的微信。" data-qr-description-en="Scan the QR code to add me on WeChat.">
                 <span class="personal-link-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24"><path d={personalIconMap[item.label].path}></path></svg>
                 </span>
