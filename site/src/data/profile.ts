@@ -18,6 +18,7 @@ export type Publication = {
   correspondingAuthor?: string;
   equalContribution?: string[];
   pdf?: string;
+  pdfDownload?: string;
   doi?: string;
   code?: string;
   url: string;
@@ -136,7 +137,8 @@ export const publications: Publication[] = [
         zh: 'Springer 出版的数学期刊，聚焦复分析及其应用和相关计算方法。'
       }
     },
-    pdf: 'https://link.springer.com/content/pdf/10.1007/s40315-026-00630-w.pdf',
+    pdf: '/papers/xiao-guo-cmft.pdf',
+    pdfDownload: 'Xiao-Guo-CMFT.pdf',
     doi: '10.1007/s40315-026-00630-w',
     url: 'https://arxiv.org/abs/2608.04540',
     description: { en: 'An infinitesimal circular version of Morera’s theorem, characterizing holomorphicity through asymptotic local circular integrals.', zh: 'Morera 定理的无穷小圆周版本，通过局部圆周积分的渐近条件刻画全纯性。' }
