@@ -943,6 +943,28 @@ svg {
   margin: 0.2rem 0 0;
 }
 
+.journal-rankings {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.2rem 0.9rem;
+  margin: 0.6rem 0 0;
+}
+
+.journal-rankings dt {
+  font-weight: 500;
+}
+
+.journal-rankings dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.journal-ranking-edition {
+  display: inline-block;
+  color: var(--ink-4);
+  font-size: 12px;
+}
+
 .award-list {
   display: flex;
   flex-direction: column;

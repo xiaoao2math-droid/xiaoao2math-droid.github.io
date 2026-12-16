@@ -23,7 +23,12 @@ export type Publication = {
   code?: string;
   url: string;
   description: Localized;
-  journal?: { name: string; url: string; description: Localized };
+  journal?: {
+    name: string;
+    url: string;
+    description: Localized;
+    rankings?: { index: string; jcr: Localized; cas: Localized };
+  };
 };
 
 type ProfileLink = { label: string; url: string; iconSrc?: string };
@@ -128,6 +133,11 @@ export const publications: Publication[] = [
       description: {
         en: 'A journal of the Southeast Asian Mathematical Society that publishes original research across mathematics.',
         zh: '东南亚数学会的学术期刊，刊载数学各领域的原创研究。'
+      },
+      rankings: {
+        index: 'ESCI',
+        jcr: { en: 'Mathematics Q4', zh: '数学 Q4' },
+        cas: { en: 'Mathematics (broad category), Zone 4', zh: '数学大类 4 区' }
       }
     },
     pdf: 'https://arxiv.org/pdf/2608.05711',
@@ -147,6 +157,11 @@ export const publications: Publication[] = [
       description: {
         en: 'A Springer journal focused on complex analysis, its applications, and related computational methods.',
         zh: 'Springer 出版的数学期刊，聚焦复分析及其应用和相关计算方法。'
+      },
+      rankings: {
+        index: 'SCIE',
+        jcr: { en: 'Mathematics Q3 · Applied Mathematics Q4', zh: '数学 Q3 · 应用数学 Q4' },
+        cas: { en: 'Mathematics (broad category), Zone 4', zh: '数学大类 4 区' }
       }
     },
     pdf: '/papers/xiao-guo-cmft.pdf',
