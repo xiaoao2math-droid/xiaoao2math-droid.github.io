@@ -959,12 +959,6 @@ svg {
   color: var(--ink-2);
 }
 
-.journal-ranking-edition {
-  display: inline-block;
-  color: var(--ink-4);
-  font-size: 12px;
-}
-
 .award-list {
   display: flex;
   flex-direction: column;

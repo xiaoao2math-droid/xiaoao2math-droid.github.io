@@ -117,6 +117,7 @@ export const courses = [
   { title: { zh: '数学建模', en: 'Mathematical Modeling' }, score: 98 }
 ];
 
+// Journal rankings use the 2026 JCR edition and the 2025 CAS upgraded edition.
 export const publications: Publication[] = [
   {
     year: '2026',
@@ -137,7 +138,7 @@ export const publications: Publication[] = [
       rankings: {
         index: 'ESCI',
         jcr: { en: 'Mathematics Q4', zh: '数学 Q4' },
-        cas: { en: 'Mathematics (broad category), Zone 4', zh: '数学大类 4 区' }
+        cas: { en: 'Zone 4 in the Mathematics broad category', zh: '数学大类 4 区' }
       }
     },
     pdf: 'https://arxiv.org/pdf/2608.05711',
@@ -161,7 +162,7 @@ export const publications: Publication[] = [
       rankings: {
         index: 'SCIE',
         jcr: { en: 'Mathematics Q3 · Applied Mathematics Q4', zh: '数学 Q3 · 应用数学 Q4' },
-        cas: { en: 'Mathematics (broad category), Zone 4', zh: '数学大类 4 区' }
+        cas: { en: 'Zone 4 in the Mathematics broad category', zh: '数学大类 4 区' }
       }
     },
     pdf: '/papers/xiao-guo-cmft.pdf',
