@@ -41,7 +41,7 @@ const primarySocials: ProfileLink[] = [
 export const profile = {
   name: 'Xiao Ao',
   authorName: 'Ao Xiao',
-  displayName: { en: 'Xiao Ao', zh: '肖傲' },
+  displayName: { en: 'Xiao, Ao', zh: '肖傲' },
   role: { en: 'Undergraduate Student', zh: '数学与应用数学本科生' },
   institution: { en: 'Northwest Normal University', zh: '西北师范大学' },
   affiliation: { en: 'Mathematics and Statistics · Northwest Normal University', zh: '数学与统计学院 · 西北师范大学' },
