@@ -83,7 +83,7 @@ export const education: TimelineItem[] = [{
   subtitle: { en: 'B.Sc. in Mathematics and Applied Mathematics (in progress)', zh: '数学与应用数学 · 理学学士（在读）' },
   location: { en: 'Lanzhou, China', zh: '中国 · 兰州' },
   descriptionItems: [
-    { en: 'GPA 4.01/5.0 · Major rank: Top 2.5% · Overall assessment: 1/56', zh: 'GPA 4.01/5.0 · 专业排名前 2.5% · 综合测评 1/56' },
+    { en: 'GPA 4.06/5.0 · Major rank: Top 2.5% · Overall assessment: 1/56', zh: 'GPA 4.06/5.0 · 专业排名前 2.5% · 综合测评 1/56' },
     { en: 'A foundation in analysis, algebra, geometry, probability, and mathematical modeling.', zh: '系统学习分析、代数、几何、概率统计与数学建模，持续训练数学证明和问题分析能力。' }
   ]
 }, {
